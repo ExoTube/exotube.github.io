@@ -1,0 +1,37 @@
+{
+  "name": "ExoTube",
+  "subtitle": "Música y videos sin anuncios.",
+  "description": "La fuente oficial de ExoTube para iPhone: gratis, sin anuncios y de código abierto.",
+  "iconURL": "https://exotube.github.io/img/icono-iphone.png",
+  "website": "https://exotube.github.io",
+  "tintColor": "#2EE67A",
+  "apps": [
+    {
+      "name": "ExoTube",
+      "bundleIdentifier": "io.github.exotube.app",
+      "developerName": "ExoTube",
+      "subtitle": "Música y videos sin anuncios.",
+      "localizedDescription": "Busca en YouTube, escucha con la pantalla apagada y descarga música y videos para tenerlos sin internet. También descarga de TikTok, Instagram, X y Facebook pegando el enlace. Gratis, sin anuncios y sin registro.\n\nVersión beta: todavía no se ha probado en un iPhone real.",
+      "iconURL": "https://exotube.github.io/img/icono-iphone.png",
+      "tintColor": "#2EE67A",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1",
+          "buildVersion": "1",
+          "marketingVersion": "0.1 beta",
+          "date": "2026-10-05",
+          "localizedDescription": "Primera versión de prueba para iPhone.",
+          "downloadURL": "https://github.com/ExoTube/exotube-ios/releases/download/v0.1/ExoTube-0.1.ipa",
+          "size": 29637840,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}

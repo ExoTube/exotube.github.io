@@ -14,7 +14,7 @@
     <meta property="og:type" content="website">
 
     <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="css/styles.css?v=1.8">
+    <link rel="stylesheet" href="css/styles.css?v=1.8.2">
 </head>
 <body>
 
@@ -31,6 +31,7 @@
             <a href="#caracteristicas">Características</a>
             <a href="#como-funciona">Cómo funciona</a>
             <a href="#descargar">Descargar</a>
+            <a href="#iphone">iPhone</a>
             <a href="#preguntas">Preguntas</a>
         </nav>
 
@@ -260,6 +261,53 @@
                     <p>Pulsa "Instalar" y abre ExoTube. La primera vez tarda unos segundos en prepararse.</p>
                 </li>
             </ol>
+        </div>
+    </section>
+
+    <!-- IPHONE -->
+    <section class="seccion seccion--alterna" id="iphone">
+        <div class="contenedor">
+            <h2>ExoTube para iPhone <span class="etiqueta-beta">Beta</span></h2>
+            <p class="seccion__intro">La primera versión de prueba para iPhone. Apple no permite esta app en la App Store ni instalarla desde una página web, así que se instala con AltStore o Sideloadly desde una computadora, con tu propia cuenta de Apple (gratis).</p>
+
+            <div class="descarga">
+                <div class="descarga__principal">
+                    <img src="img/icono-iphone.png" alt="" width="64" height="64" class="icono-iphone">
+                    <div>
+                        <p class="descarga__nombre">ExoTube para iPhone <span>0.1 beta</span></p>
+                        <p class="descarga__datos">iOS 16 o superior · 28 MB</p>
+                    </div>
+                    <a class="boton boton--grande" href="https://github.com/ExoTube/exotube-ios/releases/download/v0.1/ExoTube-0.1.ipa">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                        Descargar .ipa
+                    </a>
+                </div>
+            </div>
+
+            <div class="aviso">
+                <h3>Es una beta</h3>
+                <p>Todavía no se ha probado en un iPhone real, solo en el simulador de Apple: ahí funcionan la búsqueda, Para ti, la biblioteca, las playlists y las descargas de X. Las descargas de YouTube y TikTok no se pudieron comprobar. Si algo falla, <a href="https://github.com/ExoTube/exotube-ios/issues">cuéntanoslo aquí</a>.</p>
+            </div>
+
+            <h3 class="subtitulo">Cómo instalarla con AltStore</h3>
+            <ol class="pasos pasos--compactos">
+                <li>
+                    <span class="pasos__numero">1</span>
+                    <p>En tu computadora (Windows o Mac), instala <a href="https://altstore.io">AltServer</a> y conecta el iPhone con el cable.</p>
+                </li>
+                <li>
+                    <span class="pasos__numero">2</span>
+                    <p>Desde AltServer, instala AltStore en el iPhone con tu cuenta de Apple. En el iPhone, activa Ajustes → Privacidad y seguridad → Modo de desarrollador.</p>
+                </li>
+                <li>
+                    <span class="pasos__numero">3</span>
+                    <p>Abre esta página en el iPhone y toca "Añadir a AltStore". Luego, en AltStore, instala ExoTube.</p>
+                </li>
+            </ol>
+            <p class="acciones-iphone">
+                <a class="boton boton--fantasma" href="altstore-classic://source?url=https://exotube.github.io/altstore.json">Añadir a AltStore</a>
+            </p>
+            <p class="nota">Con una cuenta gratis de Apple la app dura 7 días: AltStore la renueva sola si tu computadora con AltServer está encendida en la misma Wi-Fi. También puedes instalar el archivo .ipa con <a href="https://sideloadly.io">Sideloadly</a>. El código está en <a href="https://github.com/ExoTube/exotube-ios">GitHub</a>.</p>
         </div>
     </section>
 
